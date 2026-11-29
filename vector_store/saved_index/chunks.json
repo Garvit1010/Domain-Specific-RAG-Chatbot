@@ -1,0 +1,42 @@
+[
+  {
+    "source": "Company_HR_Policy.pdf",
+    "page": 1,
+    "text": "Page 1: Employee Onboarding & Working Hours Standard corporate working hours are Monday through Friday from 9:30 AM to 6:30 PM IST, including a 45-minute lunch break. Hybrid work is permitted up to 2 days per week with prior manager approval on the internal HR portal. New employees complete a 3-month probation period with bi-weekly mentor check-ins."
+  },
+  {
+    "source": "Company_HR_Policy.pdf",
+    "page": 2,
+    "text": "Page 2: Leave Policy & Public Holidays Full-time employees receive 18 days of Paid Annual Leave, 10 days of Sick Leave, and 12 public holidays per calendar year. Unused Paid Annual Leave up to 10 days may be carried forward to the next calendar year; sick leave cannot be encashed. Leave requests exceeding 3 consecutive days must be submitted at least 7 days in advance."
+  },
+  {
+    "source": "Company_HR_Policy.pdf",
+    "page": 3,
+    "text": "Page 3: Expense Reimbursement & Travel Business travel expenses including economy airfare, rail tickets, and hotel stays up to INR 4,500 per night are reimbursed within 10 business days. Meals during outstation client visits are capped at INR 1,200 per day with itemized GST receipts."
+  },
+  {
+    "source": "IT_Security_Manual.pdf",
+    "page": 1,
+    "text": "Page 1: Password & Multi-Factor Authentication Policy All corporate accounts must use passwords of at least 12 characters containing uppercase, lowercase, numeric, and special symbols. Passwords expire every 90 days, and Multi-Factor Authentication (MFA) via authenticator app is mandatory for VPN and cloud access."
+  },
+  {
+    "source": "IT_Security_Manual.pdf",
+    "page": 2,
+    "text": "Page 2: Incident Reporting & Data Classification Suspected phishing emails or data breaches must be reported to security@unlox.com within 2 hours of discovery. Confidential customer records must be encrypted at rest using AES-256 and in transit using TLS 1.3."
+  },
+  {
+    "source": "University_Academic_Handbook.pdf",
+    "page": 1,
+    "text": "Page 1: Attendance & Examination Eligibility Students must maintain a minimum of 75% attendance in both theory lectures and laboratory practicals to appear for end-semester examinations. Medical condonation up to 10% (lowering the threshold to 65%) requires a registered medical practitioner certificate submitted within 5 days of recovery."
+  },
+  {
+    "source": "University_Academic_Handbook.pdf",
+    "page": 2,
+    "text": "Page 2: Grading System & SGPA Calculation Academic performance is evaluated on a 10-point CGPA scale: O (10 points, 90-100%), A+ (9 points, 80-89%), A (8 points, 70-79%), B+ (7 points, 60-69%), and F (0 points, below 40%). Continuous Internal Assessment (CIA) carries 40% weightage and the End-Semester Examination carries 60% weightage."
+  },
+  {
+    "source": "University_Academic_Handbook.pdf",
+    "page": 3,
+    "text": "Page 3: Project Submission & Plagiarism Rules Final-year and major project reports must maintain a similarity index below 15% on Turnitin. Late project submissions incur a penalty of 10% grade reduction per day up to a maximum of 3 days."
+  }
+]
